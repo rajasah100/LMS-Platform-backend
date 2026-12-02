@@ -1,0 +1,488 @@
+// Table and column names match what the app used before (snake_case), so
+// the JSON the API returns is unchanged. Enum-like String fields are
+// validated in utils/model.js rather than as Postgres enums, since several
+// values ("super-admin", "Full-time", "Machine Learning") aren't valid
+// Prisma enum identifiers.
+//
+// After changing this file: npm run db:migrate -- --name <what-changed>
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  // Hosted Postgres (Neon, Supabase, Render...) usually needs ?sslmode=require
+  url      = env("DATABASE_URL")
+}
+
+model Ad {
+  id        String   @id @default(uuid()) @db.Uuid
+  image     String
+  imageId   String?  @map("image_id")
+  link      String? // where clicking the banner goes (optional)
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("ads")
+}
+
+model Admin {
+  id        String   @id @default(uuid()) @db.Uuid
+  name      String
+  email     String   @unique
+  password  String
+  role      String   @default("editor") // super-admin | editor
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("admins")
+}
+
+model Alumni {
+  id           String   @id @default(uuid()) @db.Uuid
+  name         String
+  role         String // e.g. "Associate Software Engineer"
+  organization String // company or university name
+  orgInitial   String   @map("org_initial") // short badge text, e.g. "R", "a", "U"
+  orgColor     String?  @default("#3949de") @map("org_color") // badge background color
+  photo        String
+  photoId      String?  @map("photo_id")
+  order        Int?     @default(0)
+  published    Boolean  @default(true)
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("alumni")
+}
+
+model Contact {
+  id               String   @id @default(uuid()) @db.Uuid
+  name             String
+  email            String
+  phone            String?
+  courseInterested String?  @map("course_interested")
+  message          String
+  status           String?  @default("new") // new | contacted | closed
+  createdAt        DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt        DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("contacts")
+}
+
+model Coupon {
+  id            String    @id @default(uuid()) @db.Uuid
+  code          String    @unique
+  discountType  String?   @default("percent") @map("discount_type") // percent | flat
+  discountValue Float     @map("discount_value")
+  maxUses       Int?      @default(0) @map("max_uses") // 0 = unlimited
+  usedCount     Int?      @default(0) @map("used_count")
+  expiresAt     DateTime? @map("expires_at") @db.Timestamptz(6)
+  active        Boolean   @default(true)
+  createdAt     DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt     DateTime  @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("coupons")
+}
+
+model Course {
+  id               String   @id @default(uuid()) @db.Uuid
+  title            String
+  slug             String   @unique
+  category         String
+  shortDescription String   @map("short_description")
+  description      String
+  duration         String
+  level            String?  @default("Beginner") // Beginner | Intermediate | Advanced
+  price            Float
+  discountPrice    Float?   @map("discount_price")
+  thumbnail        String
+  thumbnailId      String?  @map("thumbnail_id")
+  curriculum       Json     @default("[]") // [{ week, topics: [String] }]
+  // Structured video lessons: [{ title, subtitle, videoUrl }]. The first 3
+  // are always free to preview; the rest unlock once a student has a
+  // confirmed enrollment. See courseRoutes.js for the access-control logic.
+  modules          Json     @default("[]")
+  syllabusUrl      String?  @map("syllabus_url") // downloadable syllabus (PDF via Cloudinary)
+  perks            String[] @default([])
+  instructor       Json     @default("{}") // { name, title, photo }
+  featured         Boolean  @default(false)
+  published        Boolean  @default(true)
+  enrolledCount    Int?     @default(0) @map("enrolled_count")
+  rating           Float?   @default(4.8)
+  // Batch status — powers the "All / Upcoming / Ongoing Courses" stats.
+  status           String?  @default("Ongoing") // Upcoming | Ongoing | Completed
+  createdAt        DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt        DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  enrollments    Enrollment[]
+  payments       Payment[]
+  reviews        Review[]
+  liveClasses    LiveClass[]
+  studentCourses StudentCourse[]
+  wishlistedBy   Wishlist[]
+
+  @@map("courses")
+}
+
+// An enrollment request for a course, awaiting admin approval. Approving it
+// also adds a StudentCourse row.
+model Enrollment {
+  id              String   @id @default(uuid()) @db.Uuid
+  name            String
+  email           String
+  phone           String
+  city            String?
+  // Nullable so deleting a student/course keeps the enrollment history; the
+  // enroll route always requires a valid course.
+  studentId       String?  @map("student_id") @db.Uuid
+  student         Student? @relation(fields: [studentId], references: [id], onDelete: SetNull)
+  courseId        String?  @map("course_id") @db.Uuid
+  course          Course?  @relation(fields: [courseId], references: [id], onDelete: SetNull)
+  education       String?
+  experience      String?
+  profession      String?
+  schedule        String?
+  paymentPlan     String?  @map("payment_plan")
+  goals           String?
+  couponCode      String?  @map("coupon_code")
+  discountApplied Float?   @default(0) @map("discount_applied")
+  status          String?  @default("pending") // pending | confirmed | cancelled
+  createdAt       DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt       DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  payments Payment[]
+
+  @@map("enrollments")
+}
+
+model Faq {
+  id        String   @id @default(uuid()) @db.Uuid
+  question  String
+  answer    String
+  category  String?  @default("General")
+  order     Int?     @default(0)
+  published Boolean  @default(true)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("faqs")
+}
+
+model HeroBanner {
+  id          String   @id @default(uuid()) @db.Uuid
+  image       String
+  imageId     String?  @map("image_id")
+  heading     String? // optional overlay title
+  description String? // optional overlay subtitle
+  buttonText  String?  @map("button_text") // optional CTA button label
+  link        String? // where the CTA button (or whole banner, if no button text) goes
+  order       Int?     @default(0)
+  published   Boolean  @default(true)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("hero_banners")
+}
+
+model JobPosting {
+  id          String   @id @default(uuid()) @db.Uuid
+  title       String
+  company     String
+  location    String?  @default("Remote")
+  type        String?  @default("Full-time") // Full-time | Part-time | Internship | Contract
+  description String
+  applyUrl    String   @map("apply_url")
+  published   Boolean  @default(true)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("job_postings")
+}
+
+model LiveClass {
+  id              String   @id @default(uuid()) @db.Uuid
+  courseId        String   @map("course_id") @db.Uuid
+  course          Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  title           String
+  description     String?
+  platform        String?  @default("Zoom") // Zoom | Google Meet | YouTube Live | Other
+  meetingLink     String   @map("meeting_link")
+  scheduledAt     DateTime @map("scheduled_at") @db.Timestamptz(6)
+  durationMinutes Int?     @default(60) @map("duration_minutes")
+  mentorName      String?  @map("mentor_name")
+  reminderSent    Boolean  @default(false) @map("reminder_sent")
+  published       Boolean  @default(true)
+  createdAt       DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt       DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("live_classes")
+}
+
+model Mentor {
+  id                String   @id @default(uuid()) @db.Uuid
+  name              String
+  title             String // e.g. "Ex-Researcher, IISc Bangalore"
+  photo             String
+  photoId           String?  @map("photo_id")
+  education         String // e.g. "Dual M.Tech, IIT Gandhinagar"
+  description       String? // longer bio shown on the mentor's detail page
+  achievements      String[] @default([])
+  facebook          String?
+  linkedin          String?
+  twitter           String?
+  email             String?
+  website           String?
+  offersFreeSession Boolean  @default(false) @map("offers_free_session")
+  order             Int?     @default(0)
+  published         Boolean  @default(true)
+  createdAt         DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt         DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("mentors")
+}
+
+model NewsletterSubscriber {
+  id        String   @id @default(uuid()) @db.Uuid
+  email     String   @unique
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("newsletter_subscribers")
+}
+
+model Partner {
+  id        String   @id @default(uuid()) @db.Uuid
+  name      String
+  logo      String
+  logoId    String?  @map("logo_id")
+  order     Int?     @default(0)
+  published Boolean  @default(true)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("partners")
+}
+
+model Payment {
+  id              String      @id @default(uuid()) @db.Uuid
+  // Nullable so payment records survive if the enrollment/course is deleted.
+  enrollmentId    String?     @map("enrollment_id") @db.Uuid
+  enrollment      Enrollment? @relation(fields: [enrollmentId], references: [id], onDelete: SetNull)
+  courseId        String?     @map("course_id") @db.Uuid
+  course          Course?     @relation(fields: [courseId], references: [id], onDelete: SetNull)
+  amount          Float
+  transactionUuid String      @unique @map("transaction_uuid")
+  provider        String?     @default("esewa")
+  status          String?     @default("pending") // pending | completed | failed
+  providerRefId   String?     @map("provider_ref_id")
+  createdAt       DateTime    @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt       DateTime    @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("payments")
+}
+
+model Post {
+  id           String   @id @default(uuid()) @db.Uuid
+  title        String
+  slug         String   @unique
+  excerpt      String
+  content      String
+  coverImage   String?  @map("cover_image")
+  coverImageId String?  @map("cover_image_id")
+  author       String?  @default("AchieverPath Team")
+  tags         String[] @default([])
+  published    Boolean  @default(true)
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("posts")
+}
+
+model Project {
+  id          String   @id @default(uuid()) @db.Uuid
+  title       String
+  description String
+  category    String
+  techStack   String[] @default([]) @map("tech_stack")
+  thumbnail   String
+  thumbnailId String?  @map("thumbnail_id")
+  githubUrl   String?  @map("github_url")
+  liveUrl     String?  @map("live_url")
+  author      String? // student/alumnus name who built it
+  featured    Boolean  @default(false)
+  published   Boolean  @default(true)
+  order       Int?     @default(0)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("projects")
+}
+
+model Review {
+  id        String   @id @default(uuid()) @db.Uuid
+  courseId  String   @map("course_id") @db.Uuid
+  course    Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  studentId String?  @map("student_id") @db.Uuid
+  student   Student? @relation(fields: [studentId], references: [id], onDelete: SetNull)
+  name      String
+  rating    Int // 1-5
+  comment   String
+  published Boolean  @default(true)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("reviews")
+}
+
+// Singleton row for footer/contact content (social links, phone, address,
+// email) — admin-editable from Settings.
+model SiteSettings {
+  id             String   @id @default(uuid()) @db.Uuid
+  facebook       String?  @default("#")
+  instagram      String?  @default("#")
+  linkedin       String?  @default("#")
+  youtube        String?  @default("#")
+  discord        String?  @default("#")
+  contactPhone   String?  @default("+977-9800000000") @map("contact_phone")
+  contactAddress String?  @default("Biratnagar, Koshi, Nepal") @map("contact_address")
+  contactEmail   String?  @default("hello@achieverpath.com") @map("contact_email")
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("site_settings")
+}
+
+// Singleton row — the homepage stat tiles aren't reliably derivable from
+// other tables, so the admin sets them directly.
+model SiteStats {
+  id               String   @id @default(uuid()) @db.Uuid
+  studentsTrained  Int?     @default(10000) @map("students_trained")
+  placementRate    Float?   @default(91) @map("placement_rate")
+  qualifiedMentors Int?     @default(45) @map("qualified_mentors")
+  hiringPartners   Int?     @default(1000) @map("hiring_partners")
+  createdAt        DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt        DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("site_stats")
+}
+
+model Skill {
+  id        String   @id @default(uuid()) @db.Uuid
+  name      String // e.g. "Python", "TensorFlow"
+  image     String? // optional logo (Cloudinary) — falls back to a colored dot
+  imageId   String?  @map("image_id")
+  color     String?  @default("#3776AB") // icon/text color
+  bg        String?  @default("#EEF4FA") // chip background color
+  order     Int?     @default(0)
+  published Boolean  @default(true)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("skills")
+}
+
+model Student {
+  id                    String   @id @default(uuid()) @db.Uuid
+  name                  String
+  email                 String   @unique
+  password              String
+  phone                 String?
+  referralCode          String?  @unique @map("referral_code")
+  referredBy            String?  @map("referred_by")
+  referralRewardsEarned Int?     @default(0) @map("referral_rewards_earned") // successful referrals rewarded
+  createdAt             DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt             DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  enrolledCourses StudentCourse[]
+  wishlist        Wishlist[]
+  enrollments     Enrollment[]
+  reviews         Review[]
+
+  @@map("students")
+}
+
+// A course a student has been approved for, plus their progress in it.
+model StudentCourse {
+  id               String   @id @default(uuid()) @db.Uuid
+  studentId        String   @map("student_id") @db.Uuid
+  student          Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  courseId         String   @map("course_id") @db.Uuid
+  course           Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  enrolledAt       DateTime @default(now()) @map("enrolled_at") @db.Timestamptz(6)
+  progress         Int?     @default(0) // 0-100
+  completedModules Int[]    @default([]) @map("completed_modules") // indices into course.modules
+  createdAt        DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt        DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@unique([studentId, courseId])
+  @@map("student_courses")
+}
+
+model Testimonial {
+  id        String   @id @default(uuid()) @db.Uuid
+  name      String
+  role      String
+  company   String?
+  photo     String?
+  message   String
+  rating    Int?     @default(5) // 1-5
+  published Boolean  @default(true)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("testimonials")
+}
+
+model TrainingStep {
+  id          String   @id @default(uuid()) @db.Uuid
+  icon        String?  @default("route")
+  title       String
+  description String
+  highlights  String[] @default([]) // short points shown under the description, e.g. "1:1 counselling"
+  color       String?  @default("#FF6F5E")
+  image       String?  @default("")
+  imageId     String?  @default("") @map("image_id")
+  order       Int?     @default(0)
+  published   Boolean  @default(true)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("training_steps")
+}
+
+// Join table for a student's wishlisted courses.
+model Wishlist {
+  id        String   @id @default(uuid()) @db.Uuid
+  studentId String   @map("student_id") @db.Uuid
+  student   Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  courseId  String   @map("course_id") @db.Uuid
+  course    Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@unique([studentId, courseId])
+  @@map("student_wishlist")
+}
+
+// Library — books (plus notes, cheat sheets, links) shown on the public
+// /library page and managed from the admin dashboard.
+model Resource {
+  id           String   @id @default(uuid()) @db.Uuid
+  title        String
+  author       String?
+  description  String?
+  coverImage   String?  @map("cover_image") // optional; the site draws a cover when empty
+  coverImageId String?  @map("cover_image_id")
+  category     String   @default("Other") // same categories as courses
+  type         String   @default("Notes") // Book | Notes | Cheat Sheet | Link | Video
+  url          String // uploaded PDF (Cloudinary) or an external link
+  fileId       String?  @map("file_id")
+  order        Int?     @default(0)
+  published    Boolean  @default(true)
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("resources")
+}

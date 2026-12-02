@@ -1,0 +1,1770 @@
+{
+  "SiteSettings": [
+    {
+      "id": "563ef2d6-1f8a-4f86-abf8-6001ff21c7b2",
+      "facebook": "#",
+      "instagram": "#",
+      "linkedin": "#",
+      "youtube": "#",
+      "discord": "#",
+      "contactPhone": "+977-9800000000",
+      "contactAddress": "Biratnagar, Koshi, Nepal",
+      "contactEmail": "hello@achieverpath.com",
+      "createdAt": "2026-09-29T03:41:55.876Z"
+    }
+  ],
+  "SiteStats": [
+    {
+      "id": "609c2e7d-3060-4e8e-9f43-e85957958e59",
+      "studentsTrained": 10000,
+      "placementRate": 91,
+      "qualifiedMentors": 45,
+      "hiringPartners": 1000,
+      "createdAt": "2026-09-29T03:41:55.874Z"
+    }
+  ],
+  "Course": [
+    {
+      "id": "2ee07797-9b2a-44c3-9c58-512aa15a0195",
+      "title": "Data Structures & Algorithms Mastery",
+      "slug": "dsa-mastery",
+      "category": "DSA",
+      "shortDescription": "Crack coding interviews with a structured, pattern-based DSA curriculum.",
+      "description": "A 12-week program covering arrays, trees, graphs, DP and system design fundamentals, with weekly mock interviews.",
+      "duration": "12-14 weeks",
+      "level": "Advanced",
+      "price": 15000,
+      "discountPrice": 9999,
+      "thumbnail": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=800",
+      "thumbnailId": null,
+      "curriculum": [
+        {
+          "week": "Weeks 1–2",
+          "topics": [
+            "Big-O analysis",
+            "Arrays & strings",
+            "Two pointers",
+            "Sliding window"
+          ]
+        },
+        {
+          "week": "Weeks 3–4",
+          "topics": [
+            "Linked lists",
+            "Stacks & queues",
+            "Monotonic stack",
+            "Hashing"
+          ]
+        },
+        {
+          "week": "Weeks 5–6",
+          "topics": [
+            "Binary trees",
+            "BST operations",
+            "Tree traversals",
+            "Heaps & priority queues"
+          ]
+        },
+        {
+          "week": "Weeks 7–8",
+          "topics": [
+            "Graph representations",
+            "BFS & DFS",
+            "Topological sort",
+            "Shortest paths"
+          ]
+        },
+        {
+          "week": "Weeks 9–10",
+          "topics": [
+            "Recursion to DP",
+            "1D & 2D DP",
+            "Knapsack patterns",
+            "DP on strings"
+          ]
+        },
+        {
+          "week": "Weeks 11–12",
+          "topics": [
+            "Greedy algorithms",
+            "Backtracking",
+            "Intervals",
+            "Bit manipulation"
+          ]
+        },
+        {
+          "week": "Weeks 13–14",
+          "topics": [
+            "System design basics",
+            "Caching & load balancing",
+            "Mock interviews",
+            "Capstone review"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "title": "Arrays, Strings & Complexity Analysis",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Linked Lists, Stacks & Queues",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Trees & Binary Search Trees",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Graphs & Traversal Algorithms",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Dynamic Programming",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Greedy Algorithms & Backtracking",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "System Design Fundamentals",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        }
+      ],
+      "syllabusUrl": null,
+      "perks": [
+        "1:1 mentorship",
+        "Mock interviews",
+        "Placement support",
+        "Certificate"
+      ],
+      "instructor": {
+        "name": "Er. Raja Kumar Sah",
+        "photo": "https://res.cloudinary.com/dtxzneaa3/image/upload/v1791369847/achieverpath/l06o29ha9gllev6ras59.png",
+        "title": "Senior Software Engineer, Cotiviti"
+      },
+      "featured": true,
+      "published": true,
+      "enrolledCount": 0,
+      "rating": 4.8,
+      "status": "Ongoing",
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "fb98fd78-ba1a-4c35-a95e-401e7199f664",
+      "title": "AI & Machine Learning",
+      "slug": "ai-machine-learning",
+      "category": "Machine Learning",
+      "shortDescription": "Master Artificial Intelligence and Machine Learning with hands-on projects and industry-relevant curriculum.",
+      "description": "Learn supervised/unsupervised learning, deep learning, NLP, computer vision and generative AI with hands-on projects.",
+      "duration": "12-14 weeks",
+      "level": "Advanced",
+      "price": 20000,
+      "discountPrice": 14999,
+      "thumbnail": "https://images.unsplash.com/photo-1555255707-c07966088b7b?w=800",
+      "thumbnailId": null,
+      "curriculum": [
+        {
+          "week": "Weeks 1–2",
+          "topics": [
+            "Python fundamentals",
+            "NumPy & Pandas",
+            "Problem-solving practice"
+          ]
+        },
+        {
+          "week": "Weeks 3–4",
+          "topics": [
+            "Linear algebra",
+            "Probability & statistics",
+            "Exploratory data analysis"
+          ]
+        },
+        {
+          "week": "Weeks 5–6",
+          "topics": [
+            "Regression",
+            "Classification",
+            "Model evaluation",
+            "scikit-learn"
+          ]
+        },
+        {
+          "week": "Weeks 7–8",
+          "topics": [
+            "Neural networks",
+            "Backpropagation",
+            "TensorFlow / PyTorch basics"
+          ]
+        },
+        {
+          "week": "Weeks 9–10",
+          "topics": [
+            "Text preprocessing",
+            "Word embeddings",
+            "NLP with transformers"
+          ]
+        },
+        {
+          "week": "Weeks 11–12",
+          "topics": [
+            "CNNs",
+            "Image classification",
+            "Transfer learning"
+          ]
+        },
+        {
+          "week": "Weeks 13–14",
+          "topics": [
+            "Intro to LLMs",
+            "Prompting",
+            "Capstone project & deployment"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "title": "Python Programming & Logic Building",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Data Science & Mathematics",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Machine Learning Algorithms",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Deep Learning & Neural Networks",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Natural Language Processing",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Computer Vision",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Generative AI & LLMs",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        }
+      ],
+      "syllabusUrl": null,
+      "perks": [
+        "Capstone project",
+        "Kaggle guidance",
+        "Career mentorship"
+      ],
+      "instructor": {
+        "name": "Sristi Koirala",
+        "photo": "https://res.cloudinary.com/dtxzneaa3/image/upload/v1791369971/achieverpath/ime5eaxvnffsht7kgpey.jpg",
+        "title": "Data Scientist, Leapfrog Technology"
+      },
+      "featured": true,
+      "published": true,
+      "enrolledCount": 0,
+      "rating": 4.8,
+      "status": "Ongoing",
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "d36dfb3c-ff9b-43ae-875c-e12ab629b65b",
+      "title": "Data Analytics",
+      "slug": "data-analytics",
+      "category": "Data Science",
+      "shortDescription": "Transform raw data into actionable insights using modern analytics tools and techniques.",
+      "description": "Learn SQL, Python, Tableau and Power BI to turn raw data into decisions, with real business case studies.",
+      "duration": "10-12 weeks",
+      "level": "Intermediate",
+      "price": 16000,
+      "discountPrice": null,
+      "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800",
+      "thumbnailId": null,
+      "curriculum": [
+        {
+          "week": "Weeks 1–2",
+          "topics": [
+            "Excel formulas & pivot tables",
+            "SQL SELECT, JOIN, GROUP BY"
+          ]
+        },
+        {
+          "week": "Weeks 3–4",
+          "topics": [
+            "Python for analysis",
+            "Pandas data cleaning",
+            "Merging datasets"
+          ]
+        },
+        {
+          "week": "Weeks 5–6",
+          "topics": [
+            "Tableau charts",
+            "Dashboards & storytelling"
+          ]
+        },
+        {
+          "week": "Weeks 7–8",
+          "topics": [
+            "Power BI data models",
+            "DAX basics",
+            "Interactive reports"
+          ]
+        },
+        {
+          "week": "Weeks 9–12",
+          "topics": [
+            "Descriptive statistics",
+            "Hypothesis testing",
+            "Business case study capstone"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "title": "Excel & SQL Fundamentals",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Python for Data Analysis",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Data Visualization with Tableau",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Power BI Dashboards",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Statistical Analysis",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        }
+      ],
+      "syllabusUrl": null,
+      "perks": [
+        "Real business datasets",
+        "Dashboard portfolio",
+        "Certificate"
+      ],
+      "instructor": {
+        "name": "Sristi Koirala",
+        "photo": "https://res.cloudinary.com/dtxzneaa3/image/upload/v1791369971/achieverpath/ime5eaxvnffsht7kgpey.jpg",
+        "title": "Data Scientist, Leapfrog Technology"
+      },
+      "featured": true,
+      "published": true,
+      "enrolledCount": 0,
+      "rating": 4.8,
+      "status": "Ongoing",
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "269bb3d3-d8e2-498d-ab11-fb6232f11b52",
+      "title": "Ethical Hacking",
+      "slug": "ethical-hacking",
+      "category": "Cybersecurity",
+      "shortDescription": "Learn to secure systems by understanding how attackers work. Comprehensive cybersecurity training.",
+      "description": "Hands-on penetration testing, network security, and web application security training from industry practitioners.",
+      "duration": "10-12 weeks",
+      "level": "Intermediate",
+      "price": 19000,
+      "discountPrice": null,
+      "thumbnail": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800",
+      "thumbnailId": null,
+      "curriculum": [
+        {
+          "week": "Weeks 1–2",
+          "topics": [
+            "TCP/IP & networking",
+            "Linux command line",
+            "Lab setup"
+          ]
+        },
+        {
+          "week": "Weeks 3–4",
+          "topics": [
+            "OSINT",
+            "Nmap scanning",
+            "Enumeration"
+          ]
+        },
+        {
+          "week": "Weeks 5–7",
+          "topics": [
+            "OWASP Top 10",
+            "SQL injection & XSS",
+            "Burp Suite"
+          ]
+        },
+        {
+          "week": "Weeks 8–10",
+          "topics": [
+            "Exploitation basics",
+            "Privilege escalation",
+            "Post-exploitation"
+          ]
+        },
+        {
+          "week": "Weeks 11–12",
+          "topics": [
+            "Writing pentest reports",
+            "Legal & ethical practice",
+            "CTF capstone"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "title": "Networking & Linux Fundamentals",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Reconnaissance & Scanning",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Web Application Security",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Exploitation & Post-Exploitation",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Reporting & Ethical Practices",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        }
+      ],
+      "syllabusUrl": null,
+      "perks": [
+        "Capture-the-flag labs",
+        "OSCP-track guidance",
+        "Certificate"
+      ],
+      "instructor": {
+        "name": "Er. Prashant Basnet",
+        "photo": "https://api.dicebear.com/7.x/avataaars/svg?seed=Prashant",
+        "title": "Cybersecurity Lead, Deerhold"
+      },
+      "featured": true,
+      "published": true,
+      "enrolledCount": 0,
+      "rating": 4.8,
+      "status": "Ongoing",
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "c4d7c536-7272-46b9-bfcd-be7ec0821549",
+      "title": "Generative AI Engineering",
+      "slug": "genai-engineering",
+      "category": "Generative AI",
+      "shortDescription": "Build real products with LLMs, RAG pipelines and agents.",
+      "description": "Master prompt engineering, embeddings, vector databases, and agentic workflows using modern LLM APIs.",
+      "duration": "8 weeks",
+      "level": "Advanced",
+      "price": 22000,
+      "discountPrice": 16999,
+      "thumbnail": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800",
+      "thumbnailId": null,
+      "curriculum": [
+        {
+          "week": "Weeks 1–2",
+          "topics": [
+            "How LLMs work",
+            "Prompt engineering patterns",
+            "Calling LLM APIs"
+          ]
+        },
+        {
+          "week": "Weeks 3–4",
+          "topics": [
+            "Embeddings",
+            "Vector databases",
+            "Semantic search"
+          ]
+        },
+        {
+          "week": "Week 5",
+          "topics": [
+            "Retrieval-augmented generation (RAG)",
+            "Chunking & evaluation"
+          ]
+        },
+        {
+          "week": "Weeks 6–7",
+          "topics": [
+            "Tool use & agents",
+            "LangChain",
+            "Agent workflows"
+          ]
+        },
+        {
+          "week": "Week 8",
+          "topics": [
+            "Deploying LLM apps",
+            "Cost & safety",
+            "Capstone demo day"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "title": "LLM Fundamentals & Prompt Engineering",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Embeddings & Vector Databases",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Retrieval-Augmented Generation (RAG)",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Building AI Agents",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "title": "Deploying LLM Applications",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        }
+      ],
+      "syllabusUrl": null,
+      "perks": [
+        "Live projects",
+        "Internship pathway",
+        "Industry mentors"
+      ],
+      "instructor": {
+        "name": "Anisha Maharjan",
+        "photo": "https://api.dicebear.com/7.x/avataaars/svg?seed=Anisha",
+        "title": "Generative AI Engineer, Fusemachines"
+      },
+      "featured": true,
+      "published": true,
+      "enrolledCount": 0,
+      "rating": 4.8,
+      "status": "Ongoing",
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "b2ed16ba-4ec6-4b89-82ee-bb7a2b84a939",
+      "title": "Python for Absolute Beginners",
+      "slug": "python-for-beginners",
+      "category": "DSA",
+      "shortDescription": "Learn to code from zero with Python — the friendliest first language. Free, self-paced, every lesson unlocked.",
+      "description": "Never written a line of code? Start here. You'll install Python, learn variables, conditions, loops, functions and lists, then build a dozen small projects to lock it all in. It's the perfect warm-up before our DSA Mastery or AI & Machine Learning tracks.",
+      "duration": "4 weeks · self-paced",
+      "level": "Beginner",
+      "thumbnail": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=800",
+      "modules": [
+        {
+          "title": "Python in 1 Hour — your first programs",
+          "subtitle": "Programming with Mosh",
+          "videoUrl": "https://www.youtube.com/watch?v=kqtD5dpn9C8"
+        },
+        {
+          "title": "Python Full Course — variables to functions",
+          "subtitle": "freeCodeCamp.org",
+          "videoUrl": "https://www.youtube.com/watch?v=rfscVS0vtbw"
+        },
+        {
+          "title": "Python for Everybody — data, files & web",
+          "subtitle": "freeCodeCamp.org",
+          "videoUrl": "https://www.youtube.com/watch?v=8DvywoWv6fI"
+        },
+        {
+          "title": "Build 12 Beginner Python Projects",
+          "subtitle": "freeCodeCamp.org",
+          "videoUrl": "https://www.youtube.com/watch?v=8ext9G7xspg"
+        }
+      ],
+      "curriculum": [
+        {
+          "week": "Week 1",
+          "topics": [
+            "Installing Python",
+            "Variables & data types",
+            "Input & output"
+          ]
+        },
+        {
+          "week": "Week 2",
+          "topics": [
+            "Conditions",
+            "Loops",
+            "Functions"
+          ]
+        },
+        {
+          "week": "Week 3",
+          "topics": [
+            "Lists & dictionaries",
+            "Files",
+            "Working with data"
+          ]
+        },
+        {
+          "week": "Week 4",
+          "topics": [
+            "Mini projects",
+            "Debugging",
+            "What to learn next"
+          ]
+        }
+      ],
+      "perks": [
+        "All lessons free",
+        "Beginner friendly",
+        "Projects included",
+        "Self-paced"
+      ],
+      "instructor": {
+        "name": "Er. Raja Kumar Sah",
+        "title": "Senior Software Engineer, Cotiviti",
+        "photo": "https://res.cloudinary.com/dtxzneaa3/image/upload/v1791369847/achieverpath/l06o29ha9gllev6ras59.png"
+      },
+      "price": 0,
+      "discountPrice": null,
+      "thumbnailId": null,
+      "syllabusUrl": null,
+      "featured": false,
+      "published": true,
+      "enrolledCount": 0,
+      "rating": 0,
+      "status": "Ongoing",
+      "createdAt": "2026-10-07T11:01:49.229Z"
+    },
+    {
+      "id": "bd357d68-a90c-4c6a-b755-7559543702dd",
+      "title": "Web Development Basics: HTML, CSS & JavaScript",
+      "slug": "web-development-basics",
+      "category": "Full Stack",
+      "shortDescription": "Build your first websites with HTML, CSS and JavaScript — the foundation of every web developer.",
+      "description": "Learn how the web works and build real pages from scratch. You'll structure content with HTML, style it with CSS (including Flexbox and responsive layouts) and add interactivity with JavaScript. Finish with a personal portfolio page you can share.",
+      "duration": "5 weeks · self-paced",
+      "level": "Beginner",
+      "thumbnail": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800",
+      "modules": [
+        {
+          "title": "HTML — structure your first web page",
+          "subtitle": "freeCodeCamp.org",
+          "videoUrl": "https://www.youtube.com/watch?v=kUMe1FH4CHE"
+        },
+        {
+          "title": "CSS Crash Course for Absolute Beginners",
+          "subtitle": "Traversy Media",
+          "videoUrl": "https://www.youtube.com/watch?v=yfoY53QXEnI"
+        },
+        {
+          "title": "CSS Full Course — layouts & responsive design",
+          "subtitle": "freeCodeCamp.org",
+          "videoUrl": "https://www.youtube.com/watch?v=OXGznpKZ_sA"
+        },
+        {
+          "title": "JavaScript — your first step",
+          "subtitle": "Programming with Mosh",
+          "videoUrl": "https://www.youtube.com/watch?v=W6NZfCO5SIk"
+        },
+        {
+          "title": "JavaScript Full Course for Beginners",
+          "subtitle": "freeCodeCamp.org",
+          "videoUrl": "https://www.youtube.com/watch?v=PkZNo7MFNFg"
+        }
+      ],
+      "curriculum": [
+        {
+          "week": "Week 1",
+          "topics": [
+            "How the web works",
+            "HTML elements",
+            "Forms & links"
+          ]
+        },
+        {
+          "week": "Week 2",
+          "topics": [
+            "CSS selectors",
+            "Box model",
+            "Colors & typography"
+          ]
+        },
+        {
+          "week": "Week 3",
+          "topics": [
+            "Flexbox",
+            "Responsive design",
+            "Media queries"
+          ]
+        },
+        {
+          "week": "Week 4",
+          "topics": [
+            "JavaScript basics",
+            "DOM manipulation",
+            "Events"
+          ]
+        },
+        {
+          "week": "Week 5",
+          "topics": [
+            "Portfolio project",
+            "Publishing your site"
+          ]
+        }
+      ],
+      "perks": [
+        "All lessons free",
+        "Build a portfolio page",
+        "Beginner friendly",
+        "Self-paced"
+      ],
+      "instructor": {
+        "name": "Er. Raja Kumar Sah",
+        "title": "Senior Software Engineer, Cotiviti",
+        "photo": "https://res.cloudinary.com/dtxzneaa3/image/upload/v1791369847/achieverpath/l06o29ha9gllev6ras59.png"
+      },
+      "price": 0,
+      "discountPrice": null,
+      "thumbnailId": null,
+      "syllabusUrl": null,
+      "featured": false,
+      "published": true,
+      "enrolledCount": 0,
+      "rating": 0,
+      "status": "Ongoing",
+      "createdAt": "2026-10-07T11:01:49.229Z"
+    },
+    {
+      "id": "f63e1809-52e4-4246-8f87-32d29e512c2f",
+      "title": "Introduction to Generative AI",
+      "slug": "intro-to-generative-ai",
+      "category": "Generative AI",
+      "shortDescription": "Understand how ChatGPT-style models work and learn to prompt them well — no coding background needed.",
+      "description": "A friendly introduction to large language models: what they are, how they're trained, what they're good (and bad) at, and how to write prompts that get great results. Ends with a tour of building real GenAI apps — a preview of our Generative AI Engineering track.",
+      "duration": "2 weeks · self-paced",
+      "level": "Beginner",
+      "thumbnail": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800",
+      "modules": [
+        {
+          "title": "Intro to Large Language Models",
+          "subtitle": "Andrej Karpathy",
+          "videoUrl": "https://www.youtube.com/watch?v=zjkBMFhNj_g"
+        },
+        {
+          "title": "Prompt Engineering — get better answers from LLMs",
+          "subtitle": "freeCodeCamp.org",
+          "videoUrl": "https://www.youtube.com/watch?v=_ZvnD73m40o"
+        },
+        {
+          "title": "Generative AI apps — LangChain, vector DBs & more",
+          "subtitle": "freeCodeCamp.org",
+          "videoUrl": "https://www.youtube.com/watch?v=mEsleV16qdo"
+        }
+      ],
+      "curriculum": [
+        {
+          "week": "Week 1",
+          "topics": [
+            "What an LLM is",
+            "How models are trained",
+            "Limits & hallucinations",
+            "Prompting basics"
+          ]
+        },
+        {
+          "week": "Week 2",
+          "topics": [
+            "Advanced prompting",
+            "Embeddings & vector databases",
+            "Building a simple GenAI app"
+          ]
+        }
+      ],
+      "perks": [
+        "All lessons free",
+        "No coding needed to start",
+        "Self-paced"
+      ],
+      "instructor": {
+        "name": "Anisha Maharjan",
+        "title": "Generative AI Engineer, Fusemachines",
+        "photo": "https://api.dicebear.com/7.x/avataaars/svg?seed=Anisha"
+      },
+      "price": 0,
+      "discountPrice": null,
+      "thumbnailId": null,
+      "syllabusUrl": null,
+      "featured": false,
+      "published": true,
+      "enrolledCount": 0,
+      "rating": 0,
+      "status": "Ongoing",
+      "createdAt": "2026-10-07T11:01:49.229Z"
+    }
+  ],
+  "Mentor": [
+    {
+      "id": "bd64c92d-fa43-4db6-b9e0-236bf9788eb4",
+      "name": "Er. Raja Kumar Sah",
+      "title": "Senior Software Engineer, Cotiviti",
+      "photo": "https://res.cloudinary.com/dtxzneaa3/image/upload/v1791369847/achieverpath/l06o29ha9gllev6ras59.png",
+      "photoId": "achieverpath/l06o29ha9gllev6ras59",
+      "education": "M.Sc. Computer Engineering, Pulchowk Campus",
+      "description": "Raja is a Senior Software Engineer at Cotiviti with 8+ years in backend and distributed systems, and an M.Sc. in Computer Engineering from Pulchowk Campus.\n\nHe has built ML pipelines serving millions of users and has mentored teams at Kathmandu University hackathons. At AchieverPath he leads the DSA track — teaching problem-solving patterns the way they're actually used in interviews and on the job.",
+      "achievements": [
+        "8+ years in backend & distributed systems",
+        "Built ML pipelines serving 2M+ users",
+        "Ex-mentor, Kathmandu University hackathons"
+      ],
+      "facebook": "",
+      "linkedin": "",
+      "twitter": "",
+      "email": "",
+      "website": "",
+      "offersFreeSession": true,
+      "order": 1,
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "eba09e86-4d9c-44ff-a02b-be54071b32d2",
+      "name": "Sristi Koirala",
+      "title": "Data Scientist, Leapfrog Technology",
+      "photo": "https://res.cloudinary.com/dtxzneaa3/image/upload/v1791369971/achieverpath/ime5eaxvnffsht7kgpey.jpg",
+      "photoId": "achieverpath/ime5eaxvnffsht7kgpey",
+      "education": "B.E. Computer Engineering, IOE Thapathali",
+      "description": "Sristi is a Data Scientist at Leapfrog Technology with a B.E. in Computer Engineering from IOE Thapathali.\n\nShe has published research in applied NLP, led three production ML deployments and spoken at DevFest Kathmandu. She mentors the Machine Learning and Data Analytics tracks, with a focus on turning messy real-world data into models and dashboards that people actually use.",
+      "achievements": [
+        "Published research in applied NLP",
+        "Led 3 production ML deployments",
+        "Speaker at DevFest Kathmandu"
+      ],
+      "facebook": "",
+      "linkedin": "",
+      "twitter": "",
+      "email": "",
+      "website": "",
+      "offersFreeSession": false,
+      "order": 2,
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "c12c4018-6765-465c-9028-85918e4a7bb0",
+      "name": "Er. Prashant Basnet",
+      "title": "Cybersecurity Lead, Deerhold",
+      "photo": "https://api.dicebear.com/7.x/avataaars/svg?seed=Prashant",
+      "photoId": null,
+      "education": "M.Tech Cybersecurity, IIT Gandhinagar",
+      "description": "Prashant is the Cybersecurity Lead at Deerhold and holds an M.Tech in Cybersecurity from IIT Gandhinagar.\n\nAn OSCP-certified ethical hacker, he has secured infrastructure for 20+ fintech clients and trained 500+ security students. He runs the Ethical Hacking track — hands-on labs first, theory second, and always within legal and ethical limits.",
+      "achievements": [
+        "OSCP certified ethical hacker",
+        "Secured infra for 20+ fintech clients",
+        "Trainer for 500+ security students"
+      ],
+      "facebook": null,
+      "linkedin": null,
+      "twitter": null,
+      "email": null,
+      "website": null,
+      "offersFreeSession": false,
+      "order": 3,
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "a524cc9e-9baf-486c-83e8-ed9f0bf748dd",
+      "name": "Anisha Maharjan",
+      "title": "Generative AI Engineer, Fusemachines",
+      "photo": "https://api.dicebear.com/7.x/avataaars/svg?seed=Anisha",
+      "photoId": null,
+      "education": "B.Tech AI & Data Science, KU",
+      "description": "Anisha is a Generative AI Engineer at Fusemachines with a B.Tech in AI & Data Science from Kathmandu University.\n\nShe builds retrieval-augmented generation (RAG) systems for enterprise clients and contributes to LangChain. She has mentored 100+ GenAI learners and leads the Generative AI Engineering track, from prompt engineering to deploying production LLM apps.",
+      "achievements": [
+        "Built RAG systems for enterprise clients",
+        "Open-source contributor, LangChain",
+        "Mentored 100+ GenAI learners"
+      ],
+      "facebook": null,
+      "linkedin": null,
+      "twitter": null,
+      "email": null,
+      "website": null,
+      "offersFreeSession": false,
+      "order": 4,
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    }
+  ],
+  "Alumni": [
+    {
+      "id": "e9259c50-e07b-45b7-979b-b8c4aafbd2fa",
+      "name": "Sagar Bhattarai",
+      "role": "Associate Software Engineer",
+      "organization": "eSewa",
+      "orgInitial": "e",
+      "orgColor": "#4CAF50",
+      "photo": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sagar",
+      "photoId": null,
+      "order": 1,
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "22c8fbd7-126a-4c8e-b15c-76a07dc68b7c",
+      "name": "Nisha Tamang",
+      "role": "Lead AI Engineer",
+      "organization": "Fusemachines",
+      "orgInitial": "F",
+      "orgColor": "#5e74ef",
+      "photo": "https://api.dicebear.com/7.x/avataaars/svg?seed=Nisha",
+      "photoId": null,
+      "order": 2,
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "f1ed8928-4719-4b69-942b-c0efe2363359",
+      "name": "Rohit Gurung",
+      "role": "Product Associate",
+      "organization": "Cotiviti",
+      "orgInitial": "C",
+      "orgColor": "#f5a412",
+      "photo": "https://api.dicebear.com/7.x/avataaars/svg?seed=Rohit",
+      "photoId": null,
+      "order": 3,
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "a9247ea3-e7ef-4a2b-8cc4-a6498865e8c4",
+      "name": "Kritika Basnet",
+      "role": "Research Intern",
+      "organization": "Kathmandu University",
+      "orgInitial": "KU",
+      "orgColor": "#1c2277",
+      "photo": "https://api.dicebear.com/7.x/avataaars/svg?seed=Kritika",
+      "photoId": null,
+      "order": 4,
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "d2d1e114-eaa5-4149-889d-ff97bd1fd693",
+      "name": "Bipin Shrestha",
+      "role": "Remote Research Intern",
+      "organization": "Teesside University, UK",
+      "orgInitial": "U",
+      "orgColor": "#191919",
+      "photo": "https://api.dicebear.com/7.x/avataaars/svg?seed=Bipin",
+      "photoId": null,
+      "order": 5,
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "8498e2e1-5bb4-4022-8bad-5fb28bcbf5d0",
+      "name": "Alisha Rana",
+      "role": "Software Developer",
+      "organization": "Deerhold",
+      "orgInitial": "D",
+      "orgColor": "#d9860a",
+      "photo": "https://api.dicebear.com/7.x/avataaars/svg?seed=Alisha",
+      "photoId": null,
+      "order": 6,
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    }
+  ],
+  "Project": [
+    {
+      "id": "a335db9f-ddd3-409b-b17f-d4c0483640a8",
+      "title": "Nepali News Sentiment Dashboard",
+      "description": "A real-time dashboard that scrapes Nepali news sites and visualizes sentiment trends using NLP.",
+      "category": "Data Science",
+      "techStack": [
+        "Python",
+        "Pandas",
+        "NLTK",
+        "React",
+        "Plotly"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800",
+      "thumbnailId": null,
+      "githubUrl": "https://github.com/achieverpath-community/nepali-news-sentiment",
+      "liveUrl": "",
+      "author": "Sristi Koirala",
+      "featured": true,
+      "published": true,
+      "order": 1,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "d39146c7-af68-4055-8f43-57a725bc5ae3",
+      "title": "SmartResume — AI Resume Reviewer",
+      "description": "Upload a resume and get instant AI-powered feedback on formatting, keywords, and ATS compatibility.",
+      "category": "Generative AI",
+      "techStack": [
+        "Node.js",
+        "OpenAI API",
+        "React",
+        "Tailwind"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=800",
+      "thumbnailId": null,
+      "githubUrl": "https://github.com/achieverpath-community/smart-resume",
+      "liveUrl": "",
+      "author": "Anisha Maharjan",
+      "featured": true,
+      "published": true,
+      "order": 2,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "111b7540-525b-4069-8d80-f2a79ce09a82",
+      "title": "CampusConnect — Student Portal",
+      "description": "A MERN stack portal for campus announcements, attendance and assignment submissions.",
+      "category": "Web Development",
+      "techStack": [
+        "MongoDB",
+        "Express",
+        "React",
+        "Node.js"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800",
+      "thumbnailId": null,
+      "githubUrl": "https://github.com/achieverpath-community/campus-connect",
+      "liveUrl": "",
+      "author": "Rohit Gurung",
+      "featured": true,
+      "published": true,
+      "order": 3,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "ae74b028-54ac-4c5e-bf43-e85e4e188bbb",
+      "title": "Phishing URL Detector",
+      "description": "A machine learning classifier that flags phishing URLs in real time using lexical + domain features.",
+      "category": "Cybersecurity",
+      "techStack": [
+        "Python",
+        "Scikit-Learn",
+        "Flask"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800",
+      "thumbnailId": null,
+      "githubUrl": "https://github.com/achieverpath-community/phishing-detector",
+      "liveUrl": "",
+      "author": "Er. Prashant Basnet",
+      "featured": false,
+      "published": true,
+      "order": 4,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "5ce29e2c-f49e-49d0-a340-154c6592e2f9",
+      "title": "CropVision — Crop Disease Classifier",
+      "description": "A CNN-based mobile-friendly model that identifies crop diseases from leaf photos for Nepali farmers.",
+      "category": "Machine Learning",
+      "techStack": [
+        "TensorFlow",
+        "Keras",
+        "Flask",
+        "React Native"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=800",
+      "thumbnailId": null,
+      "githubUrl": "https://github.com/achieverpath-community/cropvision",
+      "liveUrl": "",
+      "author": "Bipin Shrestha",
+      "featured": false,
+      "published": true,
+      "order": 5,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "a1f0bdcf-a793-4dde-a1ce-f85281877a0d",
+      "title": "InterviewBuddy — Mock Interview Bot",
+      "description": "A conversational agent that runs mock technical interviews and gives structured feedback.",
+      "category": "Generative AI",
+      "techStack": [
+        "LangChain",
+        "Claude API",
+        "Next.js"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=800",
+      "thumbnailId": null,
+      "githubUrl": "https://github.com/achieverpath-community/interview-buddy",
+      "liveUrl": "",
+      "author": "Alisha Rana",
+      "featured": false,
+      "published": true,
+      "order": 6,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    }
+  ],
+  "Testimonial": [
+    {
+      "id": "8a4bb138-4911-4307-af45-0b8e6091b085",
+      "name": "Anjali Rai",
+      "role": "Software Engineer",
+      "company": "Fusemachines",
+      "photo": null,
+      "message": "AchieverPath's DSA course gave me the structure I needed. I cracked 3 interviews within 2 months of completing it.",
+      "rating": 5,
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "60d84493-868c-4431-9a26-27df2fa7c559",
+      "name": "Sujan Karki",
+      "role": "ML Engineer",
+      "company": "Cotiviti",
+      "photo": null,
+      "message": "The mentors were incredibly hands-on. The capstone project became the centerpiece of my portfolio.",
+      "rating": 5,
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "fda0a601-0ea2-4d75-9f43-4fd56d88be94",
+      "name": "Priya Shrestha",
+      "role": "Data Analyst",
+      "company": "Deerhold",
+      "photo": null,
+      "message": "From zero coding background to a full-time offer — the placement support made all the difference.",
+      "rating": 5,
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    }
+  ],
+  "Faq": [
+    {
+      "id": "91052d30-09aa-49ce-ac5e-b3ae24e72cf9",
+      "question": "Do I need prior coding experience to join?",
+      "answer": "No — our Beginner-level courses (like Machine Learning Foundations) start from the basics. Intermediate/Advanced courses assume some prior programming exposure.",
+      "category": "Courses",
+      "order": 1,
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "03e6b34c-28c3-41c0-adfb-461be9e9c6d5",
+      "question": "Is there a certificate after course completion?",
+      "answer": "Yes, every course includes a certificate of completion once you finish all modules and the capstone project.",
+      "category": "Courses",
+      "order": 2,
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "68f2b020-77b8-4999-acab-33b601239437",
+      "question": "What payment methods do you accept?",
+      "answer": "We currently accept payments via eSewa. Installment plans are available for select courses — choose your preferred plan during enrollment.",
+      "category": "Payments",
+      "order": 3,
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "aacf7858-db04-4bdd-9533-3ef2a3edb453",
+      "question": "Can I get a refund if I change my mind?",
+      "answer": "Reach out to our support team within 7 days of enrollment for refund eligibility — see our full refund policy on the Contact page.",
+      "category": "Payments",
+      "order": 4,
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    }
+  ],
+  "Post": [
+    {
+      "id": "3114f3fc-1bca-47f0-a32a-a90ca2ca28b6",
+      "title": "5 Skills Every Beginner Programmer Should Learn in 2026",
+      "slug": "5-skills-every-beginner-programmer-should-learn",
+      "excerpt": "From version control to problem-solving patterns — here's what actually moves the needle for new developers.",
+      "content": "Starting your coding journey can feel overwhelming — new languages, frameworks and \"must-learn\" tools appear every month. The good news: a handful of foundational skills matter far more than any single framework. Here are five that consistently separate confident developers from those stuck in tutorial hell.\n\n1. Git & version control\nEvery team uses Git. Learn to commit in small steps, write clear commit messages, create branches and open pull requests. Put every project you build on GitHub — it becomes your portfolio.\n\n2. Core data structures\nArrays, hash maps, stacks, queues and trees show up in almost every program and every technical interview. You don't need to memorise everything; you need to know which structure fits which problem and why.\n\n3. Debugging methodically\nBeginners change code randomly until it works. Professionals read the error, form a hypothesis, add a print or breakpoint, and test it. Practise reading stack traces — they usually tell you exactly where things broke.\n\n4. Reading documentation\nTutorials get outdated; official docs don't. Get comfortable searching docs, reading function signatures and trying the examples. It's the fastest way to learn any new tool on your own.\n\n5. Building small, real projects\nFollowing along with a video feels productive, but you learn most when you build something yourself and get stuck. Start small — a to-do app, a weather dashboard, a script that renames your files — and finish it.\n\nWhere to start\nPick one language (Python or JavaScript are great first choices), set up Git, and build one tiny project this week. If you want a structured path with a mentor reviewing your code, explore our DSA and Full Stack tracks.",
+      "coverImage": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800",
+      "coverImageId": null,
+      "author": "AchieverPath Team",
+      "tags": [
+        "career",
+        "beginners",
+        "programming"
+      ],
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "f06db24c-67b9-4b79-bb1c-970393f3f40f",
+      "title": "How Our Alumni Landed Jobs at Top Tech Companies",
+      "slug": "how-our-alumni-landed-jobs",
+      "excerpt": "We asked three AchieverPath graduates what actually helped them get hired. Here's what they said.",
+      "content": "Every learner's path is different, but when we look at how our alumni moved from learning to their first tech job, the same habits show up again and again.\n\nThey built proof, not just certificates\nRecruiters skim resumes in seconds. What made our alumni stand out was a GitHub profile with two or three finished, well-documented projects — a dashboard built on real Nepali data, an ML model with a clear README, or a full-stack app someone could actually use.\n\nThey practised interviews out loud\nSolving problems alone is different from explaining your thinking to an interviewer. Mock interviews with mentors helped our learners get comfortable thinking aloud, asking clarifying questions and handling hints.\n\nThey polished their resume and LinkedIn\nShort, specific bullet points (\"Reduced API response time by caching results\") beat long lists of technologies. Our placement team reviews every resume and LinkedIn profile before learners start applying.\n\nThey used referrals and internships\nMany first jobs started as internships. Applying through referrals from mentors and hiring partners got our learners' applications in front of real engineers instead of sitting in a pile.\n\nThey kept learning after the course\nThe alumni who grew fastest kept building after graduation — contributing to open source, taking on freelance work and sharing what they learned.\n\nWant the same support? Every AchieverPath track ends with a capstone project, mock interviews and placement guidance. Book a free counselling call to find the right track for you.",
+      "coverImage": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800",
+      "coverImageId": null,
+      "author": "AchieverPath Team",
+      "tags": [
+        "alumni",
+        "career",
+        "success-stories"
+      ],
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    }
+  ],
+  "JobPosting": [
+    {
+      "id": "7aab6017-ae4b-4121-8682-e61e1a4d721b",
+      "title": "Junior Full Stack Developer",
+      "company": "Deerhold",
+      "location": "Kathmandu, Nepal (Hybrid)",
+      "type": "Full-time",
+      "description": "Looking for a junior MERN developer to join our product team. Fresh graduates from bootcamps welcome.",
+      "applyUrl": "mailto:hello@achieverpath.com?subject=Application%3A%20Junior%20Full%20Stack%20Developer%20at%20Deerhold",
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "2e5da5fd-b4b1-4545-b7f7-17646fb549ea",
+      "title": "Data Analyst Intern",
+      "company": "Cotiviti",
+      "location": "Remote",
+      "type": "Internship",
+      "description": "3-month paid internship working with real healthcare datasets under senior analyst mentorship.",
+      "applyUrl": "mailto:hello@achieverpath.com?subject=Application%3A%20Data%20Analyst%20Intern%20at%20Cotiviti",
+      "published": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    }
+  ],
+  "Coupon": [
+    {
+      "id": "2563fe18-2a52-45ac-a104-bf76c1f2b949",
+      "code": "WELCOME20",
+      "discountType": "percent",
+      "discountValue": 20,
+      "maxUses": 100,
+      "usedCount": 0,
+      "expiresAt": null,
+      "active": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    },
+    {
+      "id": "a0ca48c6-d725-4e91-8fc1-7ad1c3e9b5fc",
+      "code": "FLAT500",
+      "discountType": "flat",
+      "discountValue": 500,
+      "maxUses": 50,
+      "usedCount": 0,
+      "expiresAt": null,
+      "active": true,
+      "createdAt": "2026-09-30T06:36:53.878Z"
+    }
+  ],
+  "HeroBanner": [
+    {
+      "id": "22a68f31-88c1-47be-9bba-679d99bec0c4",
+      "image": "https://res.cloudinary.com/dtxzneaa3/image/upload/v1790656971/achieverpath/d3jls4ond3a65aigbx0e.jpg",
+      "imageId": "achieverpath/d3jls4ond3a65aigbx0e",
+      "heading": "Learn from mentors who work in tech",
+      "description": "Live classes, real projects and placement support — all in one track.",
+      "buttonText": "Explore courses",
+      "link": "/courses",
+      "order": 0,
+      "published": true,
+      "createdAt": "2026-09-29T04:46:36.246Z"
+    }
+  ],
+  "Partner": [],
+  "Ad": [],
+  "Skill": [
+    {
+      "id": "dd4d594c-28ca-4fa8-bddb-9e4e7bfa260b",
+      "name": "Python",
+      "image": null,
+      "imageId": null,
+      "color": "#3776AB",
+      "bg": "#EEF4FA",
+      "order": 0,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "e7fd4cfc-b7a9-47f7-be6d-767a9568c4e4",
+      "name": "JavaScript",
+      "image": null,
+      "imageId": null,
+      "color": "#B59A00",
+      "bg": "#FFF8D6",
+      "order": 1,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "fc6378df-2a4f-4958-8364-89e885185568",
+      "name": "React",
+      "image": null,
+      "imageId": null,
+      "color": "#087EA4",
+      "bg": "#E6F6FB",
+      "order": 2,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "bce92383-ca13-4a7e-a11a-21cf91005b82",
+      "name": "Node.js",
+      "image": null,
+      "imageId": null,
+      "color": "#339933",
+      "bg": "#EAF6EA",
+      "order": 3,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "f05b3d60-360d-4f7d-89e3-542059d4b9bc",
+      "name": "SQL",
+      "image": null,
+      "imageId": null,
+      "color": "#336791",
+      "bg": "#EAF0F6",
+      "order": 4,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "f24d614f-c4fa-4235-bfd4-0a0e19c921d8",
+      "name": "Pandas",
+      "image": null,
+      "imageId": null,
+      "color": "#150458",
+      "bg": "#EEEBF7",
+      "order": 5,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "b742f99f-2ff8-4d83-8b58-3016dd7455a7",
+      "name": "scikit-learn",
+      "image": null,
+      "imageId": null,
+      "color": "#E8742B",
+      "bg": "#FDF0E6",
+      "order": 6,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "d4b33d47-f215-4168-8bde-e70683dd1e41",
+      "name": "TensorFlow",
+      "image": null,
+      "imageId": null,
+      "color": "#FF6F00",
+      "bg": "#FFF1E5",
+      "order": 7,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "59a71c9d-8fdd-4e0d-bc19-c7f7c175c44d",
+      "name": "PyTorch",
+      "image": null,
+      "imageId": null,
+      "color": "#EE4C2C",
+      "bg": "#FDECE9",
+      "order": 8,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "ed2c8b81-14bd-48aa-a69f-5efdd96d8f17",
+      "name": "LangChain",
+      "image": null,
+      "imageId": null,
+      "color": "#1C3C3C",
+      "bg": "#E7EFEF",
+      "order": 9,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "5fd5cb40-8927-4000-ac8f-68eccf3af70d",
+      "name": "Power BI",
+      "image": null,
+      "imageId": null,
+      "color": "#B8860B",
+      "bg": "#FBF4E0",
+      "order": 10,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "8be5749a-8d1d-453b-b228-91c18c838bb8",
+      "name": "Docker",
+      "image": null,
+      "imageId": null,
+      "color": "#2496ED",
+      "bg": "#E8F3FD",
+      "order": 11,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "6f2df3b4-aa63-4c90-af8c-05c9e33e8f19",
+      "name": "Git",
+      "image": null,
+      "imageId": null,
+      "color": "#F05032",
+      "bg": "#FDEDEA",
+      "order": 12,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "ce129395-bc38-4a89-9759-aae43c8ad6c3",
+      "name": "Linux",
+      "image": null,
+      "imageId": null,
+      "color": "#333333",
+      "bg": "#EFEFEF",
+      "order": 13,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    }
+  ],
+  "TrainingStep": [
+    {
+      "id": "a93cd0f3-b0fc-429b-abd4-b00e118b42e9",
+      "icon": "route",
+      "title": "Free counselling & track selection",
+      "description": "Talk to a counsellor about your background and goals, then pick the track that fits — DSA, Machine Learning, Generative AI, Data Science or Cybersecurity.",
+      "highlights": [
+        "Free 1:1 call",
+        "Skill assessment",
+        "Personal roadmap"
+      ],
+      "color": "#FF6F5E",
+      "image": "https://res.cloudinary.com/dtxzneaa3/image/upload/v1790658459/achieverpath/nfk8d9ng3p1vbyvrsrrn.jpg",
+      "imageId": "achieverpath/nfk8d9ng3p1vbyvrsrrn",
+      "order": 0,
+      "published": true,
+      "createdAt": "2026-09-29T05:07:41.927Z"
+    },
+    {
+      "id": "6d033247-bb44-4613-a3b7-3231c61b9cb9",
+      "icon": "users",
+      "title": "Live, mentor-led classes",
+      "description": "Learn in small live batches with industry mentors. Every week has hands-on exercises, doubt-clearing sessions and recordings you can rewatch.",
+      "highlights": [
+        "Live sessions",
+        "Weekly doubt clearing",
+        "Recorded classes"
+      ],
+      "color": "#a14036",
+      "image": "https://res.cloudinary.com/dtxzneaa3/image/upload/v1790658839/achieverpath/pozvzgfix124aeptuvnp.jpg",
+      "imageId": "achieverpath/pozvzgfix124aeptuvnp",
+      "order": 1,
+      "published": true,
+      "createdAt": "2026-09-29T05:14:06.677Z"
+    },
+    {
+      "id": "48e2fb23-b028-4c14-899d-a03d4c4e794d",
+      "icon": "code",
+      "title": "Build real projects",
+      "description": "Apply what you learn in portfolio-ready projects reviewed by your mentor — the same kind of work you'll do on the job.",
+      "highlights": [
+        "Capstone project",
+        "Code reviews",
+        "GitHub portfolio"
+      ],
+      "color": "#c13425",
+      "image": "https://res.cloudinary.com/dtxzneaa3/image/upload/v1790659291/achieverpath/fmpde2h2mu3lzldkq3tt.jpg",
+      "imageId": "achieverpath/fmpde2h2mu3lzldkq3tt",
+      "order": 2,
+      "published": true,
+      "createdAt": "2026-09-29T05:21:34.552Z"
+    },
+    {
+      "id": "9d2d1faa-3c59-4218-9b9b-7d6dc5fff6fe",
+      "icon": "rocket",
+      "title": "Internship & placement support",
+      "description": "Get your resume and LinkedIn reviewed, practise in mock interviews and get referred to companies that hire AchieverPath learners.",
+      "highlights": [
+        "Resume review",
+        "Mock interviews",
+        "Hiring referrals"
+      ],
+      "color": "#5a3720",
+      "image": null,
+      "imageId": null,
+      "order": 3,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    }
+  ],
+  "Resource": [
+    {
+      "id": "9c0acce7-780c-494d-a3ca-33d54ed56235",
+      "title": "Algorithms",
+      "author": "Jeff Erickson",
+      "description": "A complete university algorithms textbook — recursion, dynamic programming, graphs and more.",
+      "coverImage": null,
+      "coverImageId": null,
+      "category": "DSA",
+      "type": "Book",
+      "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/",
+      "fileId": null,
+      "order": 0,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "bbf259b1-b396-49fd-9d24-20373632308c",
+      "title": "Open Data Structures",
+      "author": "Pat Morin",
+      "description": "Lists, trees, heaps, hashing and graphs explained with clear code and analysis.",
+      "coverImage": null,
+      "coverImageId": null,
+      "category": "DSA",
+      "type": "Book",
+      "url": "https://opendatastructures.org/",
+      "fileId": null,
+      "order": 1,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "125a25dd-d93c-4cb4-a96d-5e84c222e635",
+      "title": "Problem Solving with Algorithms and Data Structures using Python",
+      "author": "Brad Miller & David Ranum",
+      "description": "Interactive book that teaches DSA in Python with runnable examples.",
+      "coverImage": null,
+      "coverImageId": null,
+      "category": "DSA",
+      "type": "Book",
+      "url": "https://runestone.academy/ns/books/published/pythonds/index.html",
+      "fileId": null,
+      "order": 2,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "8e46eb0e-bbaf-4a07-8d77-fa6a568c6e82",
+      "title": "Mathematics for Machine Learning",
+      "author": "Deisenroth, Faisal & Ong",
+      "description": "Linear algebra, calculus and probability — the maths you need before ML.",
+      "coverImage": null,
+      "coverImageId": null,
+      "category": "Machine Learning",
+      "type": "Book",
+      "url": "https://mml-book.github.io/",
+      "fileId": null,
+      "order": 3,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "59ee4da0-b28c-4e0d-b283-29f841ab3748",
+      "title": "Dive into Deep Learning",
+      "author": "Zhang, Lipton, Li & Smola",
+      "description": "Interactive deep-learning book with runnable code for every chapter.",
+      "coverImage": null,
+      "coverImageId": null,
+      "category": "Machine Learning",
+      "type": "Book",
+      "url": "https://d2l.ai/",
+      "fileId": null,
+      "order": 4,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "6da60895-dda4-4b3f-bbad-04f20bf06ce6",
+      "title": "Neural Networks and Deep Learning",
+      "author": "Michael Nielsen",
+      "description": "A beginner-friendly explanation of how neural networks really learn.",
+      "coverImage": null,
+      "coverImageId": null,
+      "category": "Machine Learning",
+      "type": "Book",
+      "url": "http://neuralnetworksanddeeplearning.com/",
+      "fileId": null,
+      "order": 5,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "e57d5fad-73d0-4120-ae62-1f777b9e839d",
+      "title": "Understanding Deep Learning",
+      "author": "Simon J. D. Prince",
+      "description": "Modern deep learning including transformers, diffusion models and generative AI.",
+      "coverImage": null,
+      "coverImageId": null,
+      "category": "Generative AI",
+      "type": "Book",
+      "url": "https://udlbook.github.io/udlbook/",
+      "fileId": null,
+      "order": 6,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "74477f85-6e04-4410-9720-af2416300b7b",
+      "title": "Speech and Language Processing",
+      "author": "Dan Jurafsky & James H. Martin",
+      "description": "The classic NLP textbook, now covering large language models and transformers.",
+      "coverImage": null,
+      "coverImageId": null,
+      "category": "Generative AI",
+      "type": "Book",
+      "url": "https://web.stanford.edu/~jurafsky/slp3/",
+      "fileId": null,
+      "order": 7,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "9f100e5b-393a-4675-82ea-400f8312b288",
+      "title": "Python Data Science Handbook",
+      "author": "Jake VanderPlas",
+      "description": "NumPy, Pandas, Matplotlib and scikit-learn in one practical guide.",
+      "coverImage": null,
+      "coverImageId": null,
+      "category": "Data Science",
+      "type": "Book",
+      "url": "https://jakevdp.github.io/PythonDataScienceHandbook/",
+      "fileId": null,
+      "order": 8,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "47ea95a8-c2c4-43e3-9ac3-88027a822d5f",
+      "title": "An Introduction to Statistical Learning",
+      "author": "James, Witten, Hastie & Tibshirani",
+      "description": "The go-to book for regression, classification and resampling methods.",
+      "coverImage": null,
+      "coverImageId": null,
+      "category": "Data Science",
+      "type": "Book",
+      "url": "https://www.statlearning.com/",
+      "fileId": null,
+      "order": 9,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "9bb13624-4536-4103-b50b-4f46d4533236",
+      "title": "Security Engineering",
+      "author": "Ross Anderson",
+      "description": "How to build systems that stay dependable in the face of attacks.",
+      "coverImage": null,
+      "coverImageId": null,
+      "category": "Cybersecurity",
+      "type": "Book",
+      "url": "https://www.cl.cam.ac.uk/~rja14/book.html",
+      "fileId": null,
+      "order": 10,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "9de1d61c-8632-4b0b-9b8a-937e49b3a9b7",
+      "title": "The Linux Command Line",
+      "author": "William Shotts",
+      "description": "From shell basics to writing scripts — essential for security work.",
+      "coverImage": null,
+      "coverImageId": null,
+      "category": "Cybersecurity",
+      "type": "Book",
+      "url": "https://linuxcommand.org/tlcl.php",
+      "fileId": null,
+      "order": 11,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "8a846324-8e13-4280-825f-b3177dc2405f",
+      "title": "Eloquent JavaScript",
+      "author": "Marijn Haverbeke",
+      "description": "A modern introduction to JavaScript and programming, with interactive exercises.",
+      "coverImage": null,
+      "coverImageId": null,
+      "category": "Full Stack",
+      "type": "Book",
+      "url": "https://eloquentjavascript.net/",
+      "fileId": null,
+      "order": 12,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "56f01985-bff1-4124-97e4-dc275f1ab38d",
+      "title": "You Don't Know JS Yet",
+      "author": "Kyle Simpson",
+      "description": "Deep dive into how JavaScript actually works — scope, closures, objects and more.",
+      "coverImage": null,
+      "coverImageId": null,
+      "category": "Full Stack",
+      "type": "Book",
+      "url": "https://github.com/getify/You-Dont-Know-JS",
+      "fileId": null,
+      "order": 13,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "992fb78d-f225-45cf-bc8a-24826def9423",
+      "title": "Pro Git",
+      "author": "Scott Chacon & Ben Straub",
+      "description": "The official Git book — everything from first commit to branching workflows.",
+      "coverImage": null,
+      "coverImageId": null,
+      "category": "Full Stack",
+      "type": "Book",
+      "url": "https://git-scm.com/book/en/v2",
+      "fileId": null,
+      "order": 14,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "b10a9dc7-9938-450a-bf11-d2b35168b882",
+      "title": "Think Python",
+      "author": "Allen B. Downey",
+      "description": "A gentle introduction to programming and Python for complete beginners.",
+      "coverImage": null,
+      "coverImageId": null,
+      "category": "Other",
+      "type": "Book",
+      "url": "https://greenteapress.com/wp/think-python-3rd-edition/",
+      "fileId": null,
+      "order": 15,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    },
+    {
+      "id": "0f65ba66-829a-4ad5-a85c-ffd37a24d56d",
+      "title": "Automate the Boring Stuff with Python",
+      "author": "Al Sweigart",
+      "description": "Practical Python for beginners — automate files, spreadsheets, emails and the web.",
+      "coverImage": null,
+      "coverImageId": null,
+      "category": "Other",
+      "type": "Book",
+      "url": "https://automatetheboringstuff.com/",
+      "fileId": null,
+      "order": 16,
+      "published": true,
+      "createdAt": "2026-10-07T10:56:39.710Z"
+    }
+  ],
+  "LiveClass": []
+}
